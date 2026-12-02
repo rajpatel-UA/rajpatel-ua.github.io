@@ -7,6 +7,11 @@ SERPAPI_KEY environment variable is set, it falls back to SerpApi's
 google_scholar_author endpoint. If both fail, the existing JSON is left
 untouched so the site keeps showing the last good numbers.
 
+"updated" is the date the numbers were last confirmed. It is refreshed when the
+numbers change, or at least once a week even if they don't. If every attempt
+fails and the data is more than STALE_DAYS old, the script exits with an error
+so the GitHub Action turns red and GitHub emails the repository owner.
+
 Standard library only, so the GitHub Action needs no pip install.
 """
 
@@ -15,12 +20,16 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.parse
 import urllib.request
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 SCHOLAR_ID = "2qoIGecAAAAJ"
+STALE_DAYS = 10        # fail loudly once the data is this old and can't be refreshed
+REFRESH_DAYS = 7       # re-stamp "updated" at least this often when the numbers are unchanged
+RETRY_WAITS = (60, 180)  # seconds to wait before the 2nd and 3rd Scholar attempts
 OUT = Path(__file__).resolve().parent.parent / "assets" / "data" / "scholar.json"
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
@@ -73,10 +82,16 @@ def from_serpapi(key):
 
 def main():
     result, errors = None, []
-    try:
-        result = from_scholar()
-    except Exception as exc:  # noqa: BLE001 - any failure means "try the fallback"
-        errors.append(f"scholar: {exc}")
+    for attempt, wait in enumerate((0,) + RETRY_WAITS, 1):
+        if wait:
+            print(f"Scholar attempt {attempt - 1} failed; retrying in {wait}s.")
+            time.sleep(wait)
+        try:
+            result = from_scholar()
+            break
+        except Exception as exc:  # noqa: BLE001 - any failure means "retry, then try the fallback"
+            errors.append(f"scholar attempt {attempt}: {exc}")
+    if result is None:
         key = os.environ.get("SERPAPI_KEY")
         if key:
             try:
@@ -85,7 +100,16 @@ def main():
                 errors.append(f"serpapi: {exc2}")
 
     if not result or not result["papers"]:
-        print("::warning::Could not refresh Google Scholar data; keeping previous file. " + "; ".join(errors))
+        last = None
+        if OUT.exists():
+            last = date.fromisoformat(json.loads(OUT.read_text())["updated"])
+        age = (date.today() - last).days if last else None
+        msg = (f"Could not refresh Google Scholar data; keeping previous file "
+               f"(last confirmed {last}, {age} days ago). " + "; ".join(errors))
+        if age is None or age > STALE_DAYS:
+            print(f"::error::{msg} The site's numbers are now stale. Adding a SERPAPI_KEY secret avoids this.")
+            return 1
+        print(f"::warning::{msg}")
         return 0
 
     payload = {
@@ -98,11 +122,13 @@ def main():
         "papers": sorted(result["papers"], key=lambda p: (-(p["year"] or 0), p["title"])),
     }
 
-    # Only rewrite the file when the numbers change, so the weekly job doesn't commit a date bump.
+    # Rewrite the file when the numbers change, or once a week to record that they were re-checked,
+    # so the daily job doesn't commit a date bump every day.
     if OUT.exists():
         old = json.loads(OUT.read_text())
-        if {k: v for k, v in old.items() if k != "updated"} == {k: v for k, v in payload.items() if k != "updated"}:
-            print("Google Scholar data unchanged.")
+        same = {k: v for k, v in old.items() if k != "updated"} == {k: v for k, v in payload.items() if k != "updated"}
+        if same and date.fromisoformat(old["updated"]) > date.today() - timedelta(days=REFRESH_DAYS):
+            print(f"Google Scholar data unchanged (last confirmed {old['updated']}).")
             return 0
 
     OUT.parent.mkdir(parents=True, exist_ok=True)

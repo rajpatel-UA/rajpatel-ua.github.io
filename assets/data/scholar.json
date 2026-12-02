@@ -1,7 +1,7 @@
 {
   "profile": "https://scholar.google.com/citations?user=2qoIGecAAAAJ",
-  "updated": "2026-11-23",
-  "citations": 79,
+  "updated": "2026-12-02",
+  "citations": 82,
   "h_index": 4,
   "i10_index": 3,
   "publications": 11,
@@ -34,7 +34,7 @@
     {
       "title": "Towards Secure MLOps: Surveying Attacks, Mitigation Strategies, and Research Challenges",
       "year": 2026,
-      "citations": 22
+      "citations": 23
     },
     {
       "title": "Where Rules End and Judges Begin: Measuring the Judgment Boundary in Multi-Agent Systems Security",
@@ -59,7 +59,7 @@
     {
       "title": "Navigating MLOps: Insights into Maturity, Lifecycle, Tools, and Careers",
       "year": 2025,
-      "citations": 25
+      "citations": 27
     }
   ]
 }

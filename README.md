@@ -15,11 +15,11 @@ teaching.html                  # Teaching portfolio: autobiography, toolkit, phi
 assets/css/style.css           # Site styles, light and dark themes
 assets/css/doc.css             # CV / teaching page layout and print (PDF) styles
 assets/js/main.js              # Theme, motion toggle, nav, scroll-scene fallback, filters, dialogs, live Scholar numbers
-assets/data/scholar.json       # Citation stats, refreshed weekly by the GitHub Action
+assets/data/scholar.json       # Citation stats, refreshed daily by the GitHub Action
 assets/img/raj-cutout-*.avif/.webp  # Hero photo with the background removed (640/1000/1400 px)
 assets/docs/*.pdf              # Downloadable CV, research statement and teaching portfolio
 scripts/update_scholar.py      # Pulls the Google Scholar profile into scholar.json
-.github/workflows/scholar.yml  # Runs the script every Monday and commits changes
+.github/workflows/scholar.yml  # Runs the script daily and commits changes
 .nojekyll                      # Serve files as-is (no Jekyll build)
 ```
 
@@ -27,9 +27,9 @@ It's a plain static site with no build step. Push to `main` and GitHub Pages pub
 
 ## Google Scholar sync
 
-The `Update Google Scholar stats` workflow runs every Monday (or on demand from the **Actions** tab → **Run workflow**). It reads the public Scholar profile and commits `assets/data/scholar.json` only when the numbers change. The home page reads that file to update the citation count, h-index, publication count and per-paper "Cited by" badges.
+The `Update Google Scholar stats` workflow runs every day (or on demand from the **Actions** tab → **Run workflow**). It reads the public Scholar profile, retrying up to three times, and commits `assets/data/scholar.json` when the numbers change. If they haven't changed, it still re-stamps the `updated` date once a week, so the "updated" date on the home page shows when the numbers were last confirmed. The home page reads that file to update the citation count, h-index, publication count and per-paper "Cited by" badges.
 
-Google Scholar sometimes blocks cloud servers. If the job warns that it couldn't refresh, add a free [SerpApi](https://serpapi.com) key as a repository secret named `SERPAPI_KEY` (Settings → Secrets and variables → Actions) and the script will use it as a fallback. Until then the site keeps showing the last good numbers.
+Google Scholar sometimes blocks cloud servers (HTTP 403). A blocked run shows a yellow warning and keeps the last good numbers. If the numbers go more than 10 days without being confirmed, the run fails (red), and GitHub emails you. To stop the blocks, add a free [SerpApi](https://serpapi.com) key as a repository secret named `SERPAPI_KEY` (Settings → Secrets and variables → Actions) and the script will use it as a fallback. Until then the site keeps showing the last good numbers.
 
 Run it locally with `python3 scripts/update_scholar.py`.
 
@@ -37,7 +37,7 @@ Run it locally with `python3 scripts/update_scholar.py`.
 
 - **New paper:** add it to `index.html` (copy an `<li class="pub">` block; set `data-type` to `journal`, `conference` or `preprint`, plus `first` if first-authored) and to `cv.html`, then update the filter counts and the "First-author" stat.
 - **News:** add an `<li>` at the top of the `news__list` in `index.html`.
-- **Teaching video:** in `teaching.html`, replace the `video__placeholder` div with the YouTube embed shown in the comment above the `#video` section, and remove `no-print` from that section.
+- **Teaching video:** `assets/video/teaching-demo.mp4`, with captions in `teaching-demo.en.vtt` and a poster image. The transcript under the player in `teaching.html` uses the same text as the captions. If you replace the video, convert it to MP4 (H.264/AAC) with the index at the start of the file so it streams, and keep it under GitHub's 100 MB file limit.
 - **Student reviews:** in `teaching.html`, add `<figure class="review">` blocks (template in the comment above `#reviews`), delete the placeholder, and remove `no-print`.
 - **Reviewer activity:** in `index.html`, replace the `svc__empty` paragraph in the `#reviewer` card with a `svc__venues` list (template in the comment above it), and add a matching entry to the Service section of `cv.html`.
 - **Regenerate the PDFs** after editing `cv.html`, `research.html` or `teaching.html`. Serve the folder with `python3 -m http.server 8000`, then run:

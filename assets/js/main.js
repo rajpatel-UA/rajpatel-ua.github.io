@@ -307,6 +307,20 @@
       .catch(function () { /* keep the static numbers */ });
   }
 
+  /* ---------- Transcript timestamps jump the teaching video to that moment ---------- */
+  var demo = document.getElementById('demo-video');
+  if (demo) {
+    document.querySelectorAll('.transcript__time[data-t]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        demo.currentTime = parseFloat(btn.getAttribute('data-t')) || 0;
+        demo.scrollIntoView({ block: 'center', behavior: motionOff() ? 'auto' : 'smooth' });
+        var p = demo.play();
+        if (p && p.catch) p.catch(function () {});
+        demo.focus({ preventScroll: true });
+      });
+    });
+  }
+
   /* ---------- Footer year ---------- */
   var year = document.getElementById('year');
   if (year) year.textContent = new Date().getFullYear();

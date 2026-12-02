@@ -1,0 +1,3 @@
+# Original video exports (the site uses assets/video/teaching-demo.mp4)
+*.mov
+.DS_Store

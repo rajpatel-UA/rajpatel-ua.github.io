@@ -422,6 +422,23 @@
 }
 .video__play .icon { width: 26px; height: 26px; fill: currentColor; margin-left: 4px; }
 
+/* Self-hosted video: keep the recording's own shape and show the poster under the player */
+.video--file { aspect-ratio: 1668 / 1080; background: #000; }
+.video--file video { object-fit: contain; background: #000; }
+.video__meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 14px; color: var(--muted); font-size: .92rem; }
+.video__meta b { color: var(--text); font-weight: 600; }
+.transcript { margin-top: 18px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface-solid); }
+.transcript > summary { cursor: pointer; padding: 14px 18px; font-weight: 600; list-style-position: inside; }
+.transcript > summary:hover { color: var(--accent); }
+.transcript[open] > summary { border-bottom: 1px solid var(--border); }
+.transcript__body { max-height: 420px; overflow-y: auto; padding: 6px 18px 16px; }
+.transcript__body p { display: grid; grid-template-columns: 4.2em 1fr; gap: 12px; margin: 10px 0; line-height: 1.6; }
+.transcript__time { align-self: start; justify-self: start; padding: .15em .4em; margin-top: .1em; border: 1px solid transparent; border-radius: 6px; background: none; font-family: var(--font-mono); font-size: .82rem; color: var(--accent); cursor: pointer; }
+.transcript__time:hover { border-color: var(--accent); }
+.transcript__speaker { font-weight: 600; color: var(--text); }
+.transcript__body .transcript__note { display: block; margin: 0 0 4px; padding-top: 10px; color: var(--muted); font-size: .88rem; }
+@media (max-width: 560px) { .transcript__body p { grid-template-columns: 1fr; gap: 2px; } }
+
 /* Student reviews */
 .reviews { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
 .review {
