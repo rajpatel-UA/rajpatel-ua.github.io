@@ -1,0 +1,301 @@
+{
+ "_doc": "Registry of Raj's papers for the Research Impact page. openalex/s2 are the IDs used to find citing papers; authors are used to separate self and co-author citations from independent ones. Add a paper here when it's published.",
+ "self": {
+  "name": "Raj Patel",
+  "openalex": "A5104028266",
+  "institutions": [
+   "University of Alabama",
+   "Mississippi State University"
+  ],
+  "orcid": "0009-0005-2398-9944"
+ },
+ "papers": [
+  {
+   "key": "navigating",
+   "short": "Navigating MLOps",
+   "title": "Navigating MLOps: Insights into Maturity, Lifecycle, Tools, and Careers",
+   "year": 2025,
+   "venue": "IEEE CAI 2025",
+   "status": "published",
+   "role": "co",
+   "url": "https://doi.org/10.1109/CAI64502.2025.00118",
+   "openalex": [
+    "W4412082047"
+   ],
+   "s2": [
+    "DOI:10.1109/CAI64502.2025.00118"
+   ],
+   "authors": [
+    "Jasper Stone",
+    "Raj Patel",
+    "Farbod Ghiasi",
+    "Sudip Mittal",
+    "Shahram Rahimi"
+   ]
+  },
+  {
+   "key": "secure-mlops",
+   "short": "Towards Secure MLOps",
+   "title": "Towards Secure MLOps: Surveying Attacks, Mitigation Strategies, and Research Challenges",
+   "year": 2026,
+   "venue": "ACM Transactions on AI Security and Privacy",
+   "status": "published",
+   "role": "first",
+   "url": "https://doi.org/10.1145/3796728",
+   "openalex": [
+    "W4415130145"
+   ],
+   "s2": [
+    "ARXIV:2506.02032"
+   ],
+   "authors": [
+    "Raj Patel",
+    "Himanshu Tripathi",
+    "Jasper Stone",
+    "Noorbakhsh Amiri Golilarz",
+    "Sudip Mittal",
+    "Shahram Rahimi",
+    "Vini Chaudhary"
+   ]
+  },
+  {
+   "key": "agenticcyops",
+   "short": "AgenticCyOps",
+   "title": "AgenticCyOps: Securing Multi-Agentic AI Integration in Enterprise Cyber Operations",
+   "year": 2026,
+   "venue": "ICMLA 2026 (accepted)",
+   "status": "accepted",
+   "role": "co",
+   "url": "https://arxiv.org/abs/2603.09134",
+   "openalex": [
+    "W7134971770"
+   ],
+   "s2": [
+    "ARXIV:2603.09134"
+   ],
+   "authors": [
+    "Shaswata Mitra",
+    "Raj Patel",
+    "Sudip Mittal",
+    "Md Rayhanur Rahman",
+    "Shahram Rahimi"
+   ]
+  },
+  {
+   "key": "llmz",
+   "short": "LLMZ+",
+   "title": "LLMZ+: Contextual Prompt Whitelist Principles for Agentic LLMs",
+   "year": 2025,
+   "venue": "ICMLA 2025",
+   "status": "published",
+   "role": "co",
+   "url": "https://doi.org/10.1109/ICMLA66185.2025.00213",
+   "openalex": [
+    "W4416258150"
+   ],
+   "s2": [
+    "ARXIV:2509.18557"
+   ],
+   "authors": [
+    "Tom Pawelek",
+    "Raj Patel",
+    "Charlotte Crowell",
+    "Noorbakhsh Amiri Golilarz",
+    "Sudip Mittal",
+    "Shahram Rahimi",
+    "Andy Perkins"
+   ]
+  },
+  {
+   "key": "p2p",
+   "short": "Secure P2P survey",
+   "title": "A Survey of Recent Advancements in Secure Peer-to-Peer Networks",
+   "year": 2025,
+   "venue": "ACM Computing Surveys (under review)",
+   "status": "review",
+   "role": "first",
+   "url": "https://arxiv.org/abs/2509.19539",
+   "openalex": [
+    "W7083295769"
+   ],
+   "s2": [
+    "ARXIV:2509.19539"
+   ],
+   "authors": [
+    "Raj Patel",
+    "U. Biswas",
+    "S. Kodipaka",
+    "W. Carroll",
+    "P. Peranich",
+    "M. Young"
+   ]
+  },
+  {
+   "key": "agentra",
+   "short": "Agentra",
+   "title": "Agentra: A Supervisable Multi-Agent Framework for Enterprise Intrusion Response",
+   "year": 2026,
+   "venue": "ICMLA 2026",
+   "status": "published",
+   "role": "first",
+   "url": "https://doi.org/10.1109/ICMLA69890.2026.00095",
+   "openalex": [
+    "W7165198599"
+   ],
+   "s2": [
+    "ARXIV:2606.18325"
+   ],
+   "authors": [
+    "Raj Patel",
+    "Shaswata Mitra",
+    "Michele Guida",
+    "Stefano Iannucci",
+    "Sudip Mittal",
+    "Shahram Rahimi"
+   ]
+  },
+  {
+   "key": "snn",
+   "short": "The Value of Spike Timing",
+   "title": "The Value of Spike Timing: A Leakage-Resistant Benchmark of SNN Design Choices for Network Intrusion Detection",
+   "year": 2026,
+   "venue": "IEEE CogMI 2026",
+   "status": "published",
+   "role": "first",
+   "award": "Best Student Paper",
+   "url": "https://arxiv.org/abs/2606.01442",
+   "openalex": [
+    "W7163159042"
+   ],
+   "s2": [
+    "ARXIV:2606.01442"
+   ],
+   "authors": [
+    "Raj Patel",
+    "Shaswata Mitra",
+    "David Amebley",
+    "Taye Akinrele",
+    "Sayanton Dibbo",
+    "Sudip Mittal",
+    "Shahram Rahimi"
+   ]
+  },
+  {
+   "key": "irsda",
+   "short": "IRSDA",
+   "title": "IRSDA: An Agent-Orchestrated Framework for Enterprise Intrusion Response",
+   "year": 2025,
+   "venue": "IEEE BigData 2025",
+   "status": "published",
+   "role": "co",
+   "url": "https://doi.org/10.1109/BigData66926.2025.11402393",
+   "openalex": [
+    "W7134165493"
+   ],
+   "s2": [
+    "ARXIV:2511.19644"
+   ],
+   "authors": [
+    "Damodar Panigrahi",
+    "Raj Patel",
+    "Shaswata Mitra",
+    "Sudip Mittal",
+    "Shahram Rahimi"
+   ]
+  },
+  {
+   "key": "shortcut",
+   "short": "Shortcut Learning",
+   "title": "Shortcut Learning in Early Intrusion Detection: Header Fingerprints Across Four Datasets",
+   "year": 2026,
+   "venue": "IEEE TPS 2026 (accepted)",
+   "status": "accepted",
+   "role": "co",
+   "award": "Best Student Paper",
+   "url": "https://github.com/micheleguidaa/early-nids-artifact",
+   "openalex": [],
+   "s2": [],
+   "authors": [
+    "Michele Guida",
+    "Stefano Iannucci",
+    "Raj Patel",
+    "Shahram Rahimi",
+    "Sudip Mittal",
+    "Paolo Merialdo"
+   ]
+  },
+  {
+   "key": "rules-end",
+   "short": "Where Rules End",
+   "title": "Where Rules End and Judges Begin: Measuring the Judgment Boundary in Multi-Agent Systems Security",
+   "year": 2026,
+   "venue": "AIDC '26 at ACSAC 2026 (accepted)",
+   "status": "accepted",
+   "role": "co",
+   "url": "https://arxiv.org/abs/2610.07657",
+   "openalex": [
+    "W7220923695"
+   ],
+   "s2": [
+    "ARXIV:2610.07657"
+   ],
+   "authors": [
+    "Shaswata Mitra",
+    "Raj Patel",
+    "Subash Neupane",
+    "Sudip Mittal",
+    "Md Rayhanur Rahman",
+    "Shahram Rahimi"
+   ]
+  },
+  {
+   "key": "agentic-survey",
+   "short": "Agentic AI for Cyber Defense",
+   "title": "Agentic AI for Cyber Defense: A Survey of Failure Modes, Applications, and Research Opportunities",
+   "year": 2026,
+   "venue": "ACM TAISAP (minor revision)",
+   "status": "review",
+   "role": "co",
+   "url": "https://www.preprints.org/manuscript/202608.0865",
+   "openalex": [
+    "W7165639930"
+   ],
+   "s2": [],
+   "authors": [
+    "Shaswata Mitra",
+    "Raj Patel",
+    "Sudip Mittal",
+    "Md Rayhanur Rahman",
+    "Shahram Rahimi"
+   ]
+  },
+  {
+   "key": "attractor",
+   "short": "Staying on the Attractor",
+   "title": "Staying on the Attractor: Supervising Neural Surrogates of 3D Turbulence Where They Leave It",
+   "year": 2026,
+   "venue": "Under review",
+   "status": "review",
+   "role": "co",
+   "url": "https://arxiv.org/abs/2609.32864",
+   "openalex": [
+    "W7214766913"
+   ],
+   "s2": [
+    "ARXIV:2609.32864"
+   ],
+   "authors": [
+    "Yilong Dai",
+    "Shaswata Mitra",
+    "Raj Patel",
+    "Yiming Sun",
+    "Shengyu Chen",
+    "Jiaqi Gong",
+    "Sudip Mittal",
+    "Shahram Rahimi",
+    "Xiaowei Jia",
+    "Runlong Yu"
+   ]
+  }
+ ]
+}

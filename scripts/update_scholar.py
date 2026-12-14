@@ -31,6 +31,7 @@ STALE_DAYS = 10        # fail loudly once the data is this old and can't be refr
 REFRESH_DAYS = 7       # re-stamp "updated" at least this often when the numbers are unchanged
 RETRY_WAITS = (60, 180)  # seconds to wait before the 2nd and 3rd Scholar attempts
 OUT = Path(__file__).resolve().parent.parent / "assets" / "data" / "scholar.json"
+HISTORY = OUT.with_name("citation-history.json")  # total citations over time, for the Research Impact page
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/130.0 Safari/537.36")
 
@@ -63,7 +64,12 @@ def from_scholar():
                 "year": int(year.group(1)) if year and year.group(1) else None,
                 "citations": int(cites.group(1)) if cites and cites.group(1) else 0,
             })
-    return {"citations": stats[0], "h_index": stats[2], "i10_index": stats[4], "papers": papers}
+    # Citations-per-year histogram. Bars are listed right to left by z-index (1 = latest year).
+    years = re.findall(r'class="gsc_g_t"[^>]*>(\d{4})<', page)
+    bars = re.findall(r'class="gsc_g_a"[^>]*z-index:(\d+)[^>]*>\s*<span class="gsc_g_al">(\d+)</span>', page)
+    by_year = {years[len(years) - int(z)]: int(n) for z, n in bars if 0 < int(z) <= len(years)}
+    return {"citations": stats[0], "h_index": stats[2], "i10_index": stats[4], "papers": papers,
+            "by_year": dict(sorted(by_year.items()))}
 
 
 def from_serpapi(key):
@@ -77,7 +83,19 @@ def from_serpapi(key):
         "citations": (a.get("cited_by") or {}).get("value") or 0,
     } for a in data.get("articles", [])]
     return {"citations": table["citations"], "h_index": table["h_index"],
-            "i10_index": table["i10_index"], "papers": papers}
+            "i10_index": table["i10_index"], "papers": papers,
+            "by_year": {str(g["year"]): g["citations"] for g in data["cited_by"].get("graph", [])}}
+
+
+def record_history(payload):
+    """Add a point to citation-history.json whenever the citation total changes."""
+    hist = json.loads(HISTORY.read_text()) if HISTORY.exists() else {"points": []}
+    pts = hist["points"]
+    if pts and pts[-1]["citations"] == payload["citations"]:
+        return
+    pts.append({"date": payload["updated"], "citations": payload["citations"],
+                "h_index": payload["h_index"], "i10_index": payload["i10_index"]})
+    HISTORY.write_text(json.dumps(hist, indent=1) + "\n")
 
 
 def main():
@@ -119,8 +137,10 @@ def main():
         "h_index": result["h_index"],
         "i10_index": result["i10_index"],
         "publications": len(result["papers"]),
+        "by_year": result.get("by_year", {}),
         "papers": sorted(result["papers"], key=lambda p: (-(p["year"] or 0), p["title"])),
     }
+    record_history(payload)
 
     # Rewrite the file when the numbers change, or once a week to record that they were re-checked,
     # so the daily job doesn't commit a date bump every day.

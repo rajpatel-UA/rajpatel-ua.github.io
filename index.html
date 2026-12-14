@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261202a">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261214a">
 
   <script>
     // Apply saved theme before first paint to avoid a flash.
@@ -54,6 +54,9 @@
       "https://scholar.google.com/citations?user=2qoIGecAAAAJ",
       "https://github.com/rajpatel-UA",
       "https://www.linkedin.com/in/uarajpatel/",
+      "https://orcid.org/0009-0005-2398-9944",
+      "https://www.semanticscholar.org/author/2352908908",
+      "https://www.researchgate.net/profile/Raj-Patel-89",
       "https://eng.ua.edu/eng-directory/raj-patel/"
     ]
   }
@@ -64,6 +67,9 @@
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
       <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+      <symbol id="i-orcid" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.5 10.5V17"/><path d="M8.5 7.5v.01"/><path d="M11.5 9.5h2a3.75 3.75 0 0 1 0 7.5h-2z"/></symbol>
+      <symbol id="i-s2" viewBox="0 0 24 24"><path d="M2 6.5c3.5-1.2 7-.8 10 1.8 3-2.6 6.5-3 10-1.8V19c-3.5-1.2-7-.8-10 1.8-3-2.6-6.5-3-10-1.8z"/><path d="M12 8.3v12.5"/></symbol>
+      <symbol id="i-rg" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M6.5 16V8h2.6a2.2 2.2 0 0 1 0 4.4H6.5"/><path d="M9.3 12.4 11 16"/><path d="M17.6 9.2a2.6 2.6 0 0 0-4.4 1.9v1.8a2.6 2.6 0 0 0 4.6 1.6V12.6h-2"/></symbol>
       <symbol id="i-scholar" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/><path d="M22 10v6"/></symbol>
       <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
       <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
@@ -106,6 +112,7 @@
         <a href="#portfolio">Portfolio</a>
         <a href="#research">Research</a>
         <a href="#publications">Publications</a>
+        <a href="impact.html">Impact</a>
         <a href="teaching.html">Teaching</a>
         <a href="#service">Service</a>
         <a href="cv.html" class="nav__cta"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-file"/></svg> CV</a>
@@ -155,12 +162,14 @@
               Explore my research
               <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-down"/></svg>
             </a>
-            <a href="cv.html" class="btn btn--ghost">
+            <a href="cv.html" class="btn btn--icon" aria-label="CV">
               <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-file"/></svg>
-              CV
             </a>
             <a href="https://scholar.google.com/citations?user=2qoIGecAAAAJ&hl=en" class="btn btn--icon" target="_blank" rel="noopener" aria-label="Google Scholar profile">
               <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-scholar"/></svg>
+            </a>
+            <a href="https://orcid.org/0009-0005-2398-9944" class="btn btn--icon" target="_blank" rel="noopener" aria-label="ORCID record">
+              <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-orcid"/></svg>
             </a>
             <a href="mailto:rpatel38@ua.edu" class="btn btn--icon" aria-label="Email Raj">
               <svg aria-hidden="true" focusable="false" class="icon"><use href="#i-mail"/></svg>
@@ -600,7 +609,8 @@
           <p class="eyebrow"><span>04</span> Publications</p>
           <h2>Papers</h2>
           <p class="section__sub">
-            Citation counts sync weekly from <a href="https://scholar.google.com/citations?user=2qoIGecAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+            Citation counts sync daily from <a href="https://scholar.google.com/citations?user=2qoIGecAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>.
+            See <a href="impact.html">who cites this work and how they use it</a>.
           </p>
         </header>
 
@@ -646,7 +656,7 @@
             <div class="pub__body">
               <h3>Shortcut Learning in Early Intrusion Detection: Header Fingerprints Across Four Datasets</h3>
               <p class="pub__authors">M. Guida, S. Iannucci, <b>R. Patel</b>, S. Rahimi, S. Mittal, P. Merialdo</p>
-              <p class="pub__meta"><span class="badge badge--conf">Conference</span> IEEE TPS 2026 <a href="https://github.com/micheleguidaa/early-nids-artifact" target="_blank" rel="noopener">Code</a> <span class="badge badge--award"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-award"/></svg> Best Student Paper</span></p>
+              <p class="pub__meta"><span class="badge badge--conf">Conference</span> IEEE TPS 2026 (accepted) <a href="https://github.com/micheleguidaa/early-nids-artifact" target="_blank" rel="noopener">Code</a> <span class="badge badge--award"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-award"/></svg> Best Student Paper</span></p>
             </div>
           </li>
 
@@ -932,6 +942,9 @@
             <a class="btn btn--primary" href="mailto:rpatel38@ua.edu"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-mail"/></svg> Send an email</a>
             <a class="btn btn--ghost" href="cv.html"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-file"/></svg> CV</a>
             <a class="btn btn--ghost" href="https://scholar.google.com/citations?user=2qoIGecAAAAJ&hl=en" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-scholar"/></svg> Google Scholar</a>
+            <a class="btn btn--ghost" href="https://orcid.org/0009-0005-2398-9944" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-orcid"/></svg> ORCID</a>
+            <a class="btn btn--ghost" href="https://www.semanticscholar.org/author/2352908908" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-s2"/></svg> Semantic Scholar</a>
+            <a class="btn btn--ghost" href="https://www.researchgate.net/profile/Raj-Patel-89" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-rg"/></svg> ResearchGate</a>
             <a class="btn btn--ghost" href="https://github.com/rajpatel-UA" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-github"/></svg> GitHub</a>
             <a class="btn btn--ghost" href="https://www.linkedin.com/in/uarajpatel/" target="_blank" rel="noopener"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-linkedin"/></svg> LinkedIn</a>
           </div>
@@ -949,6 +962,6 @@
 
   <div class="toast" id="toast" aria-hidden="true"></div>
 
-  <script src="assets/js/main.js?v=20261202a" defer></script>
+  <script src="assets/js/main.js?v=20261214a" defer></script>
 </body>
 </html>

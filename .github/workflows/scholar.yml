@@ -1,4 +1,5 @@
 name: Update Google Scholar stats
+# Also refreshes the citing-paper data behind impact.html once a week.
 
 on:
   schedule:
@@ -26,16 +27,31 @@ jobs:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
         run: python scripts/update_scholar.py
 
-      - name: Commit if the numbers changed
+      # Citing papers from OpenAlex and Semantic Scholar (about 90 s, no key).
+      # Weekly on Mondays, or whenever the workflow is run by hand. It keeps
+      # the last good impact.json if either source is down.
+      - name: Refresh citing papers (weekly)
+        if: ${{ !cancelled() }}
+        continue-on-error: true
         run: |
-          if git diff --quiet -- assets/data/scholar.json; then
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || [ "$(date -u +%u)" = "1" ]; then
+            python scripts/update_impact.py
+          else
+            echo "Not Monday; skipping."
+          fi
+
+      - name: Commit if the numbers changed
+        if: ${{ !cancelled() }}
+        run: |
+          FILES="assets/data/scholar.json assets/data/citation-history.json assets/data/impact.json"
+          if git diff --quiet -- $FILES; then
             echo "No change."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/data/scholar.json
-          git commit -m "Update Google Scholar stats"
+          git add $FILES
+          git commit -m "Update Google Scholar and citation data"
           git push
           # Ask Pages to rebuild in case the bot push doesn't trigger it.
           gh api -X POST "repos/${{ github.repository }}/pages/builds" || true

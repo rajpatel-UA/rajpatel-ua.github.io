@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Impact · Raj Patel</title>
+  <meta name="description" content="Who cites Raj Patel's research, where they are, and how they build on it: citation growth, independent citations, global reach and paper-by-paper impact, from Google Scholar, OpenAlex and Semantic Scholar.">
+  <meta name="author" content="Raj Patel">
+  <meta name="theme-color" content="#051416">
+  <link rel="canonical" href="https://rajpatel-ua.github.io/impact.html">
+  <meta property="og:title" content="Research Impact · Raj Patel">
+  <meta property="og:description" content="Citation growth, independent citations from 35 countries, and how other researchers build on Raj Patel's work in AI security and cyber defense.">
+  <meta property="og:image" content="https://rajpatel-ua.github.io/assets/img/raj-patel.jpg">
+
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261214a">
+  <link rel="stylesheet" href="assets/css/doc.css?v=20261214a">
+  <link rel="stylesheet" href="assets/css/impact.css?v=20261214a">
+
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', t);
+      document.documentElement.classList.add('js');
+      if (localStorage.getItem('motion') === 'paused') document.documentElement.classList.add('motion-paused');
+    })();
+  </script>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+      <symbol id="i-left" viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><polygon points="6 4 20 12 6 20 6 4"/></symbol>
+      <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="4" width="4" height="16"/><rect x="14" y="4" width="4" height="16"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav is-scrolled" id="nav">
+    <div class="container nav__inner">
+      <a href="index.html" class="brand" aria-label="Raj Patel, home">
+        <span class="brand__name">Raj <i>Patel</i></span>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Primary">
+        <a href="index.html#about">About</a>
+        <a href="index.html#portfolio">Portfolio</a>
+        <a href="index.html#research">Research</a>
+        <a href="index.html#publications">Publications</a>
+        <a href="impact.html" class="is-active" aria-current="page">Impact</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="index.html#service">Service</a>
+        <a href="cv.html" class="nav__cta"><svg aria-hidden="true" focusable="false" class="icon"><use href="#i-file"/></svg> CV</a>
+      </nav>
+      <div class="nav__actions">
+        <button class="icon-btn" id="motion-toggle" aria-pressed="false" aria-label="Pause animations" title="Pause animations">
+          <svg aria-hidden="true" focusable="false" class="icon icon--pause"><use href="#i-pause"/></svg>
+          <svg aria-hidden="true" focusable="false" class="icon icon--play"><use href="#i-play"/></svg>
+        </button>
+        <button class="icon-btn" id="theme-toggle" aria-label="Switch color theme" title="Switch color theme">
+          <svg aria-hidden="true" focusable="false" class="icon icon--sun"><use href="#i-sun"/></svg>
+          <svg aria-hidden="true" focusable="false" class="icon icon--moon"><use href="#i-moon"/></svg>
+        </button>
+        <button class="icon-btn nav__burger" id="nav-burger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+          <svg aria-hidden="true" focusable="false" class="icon icon--open"><use href="#i-menu"/></svg>
+          <svg aria-hidden="true" focusable="false" class="icon icon--close"><use href="#i-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+    <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Research impact</p>
+        <h1>Who cites my work, <span class="grad-text">and what they build</span></h1>
+        <p class="page-hero__lead">
+          Citations show that people read a paper. This page goes further: who those researchers are, where they work,
+          and how they use the work. Every number links to the records behind it.
+        </p>
+        <p class="impact-source" id="impact-source">
+          Citation totals from Google Scholar; citing papers from OpenAlex and Semantic Scholar. Updated automatically
+          each week.
+        </p>
+        <ul class="toc" aria-label="On this page">
+          <li><a href="#overview">At a glance</a></li>
+          <li><a href="#growth">Citation growth</a></li>
+          <li><a href="#who">Who cites my work</a></li>
+          <li><a href="#reach">Where it's cited</a></li>
+          <li><a href="#building">How others build on it</a></li>
+          <li><a href="#papers">Paper by paper</a></li>
+          <li><a href="#citing">Every citing paper</a></li>
+          <li><a href="#recognition">Recognition</a></li>
+          <li><a href="#method">Method</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="doc doc--wide" id="impact" aria-busy="true">
+      <noscript><p class="impact-note">The charts and tables on this page need JavaScript. The underlying data is public:
+        <a href="assets/data/impact.json">citing papers</a>, <a href="assets/data/scholar.json">Google Scholar numbers</a> and
+        <a href="assets/data/citation-history.json">citation history</a>.</p></noscript>
+
+      <!-- ============ 01 OVERVIEW ============ -->
+      <section class="doc-section" id="overview">
+        <p class="eyebrow"><span>01</span> At a glance</p>
+        <h2>Research overview</h2>
+        <ul class="tiles" id="tiles">
+          <li class="tile"><a href="#growth"><span class="tile__value" data-k="citations">87</span><span class="tile__label">Citations on Google Scholar</span></a></li>
+          <li class="tile"><a href="#papers"><span class="tile__value" data-k="h">4</span><span class="tile__label">h-index</span></a></li>
+          <li class="tile"><a href="#citing"><span class="tile__value" data-k="citing">72</span><span class="tile__label">Papers citing my work</span></a></li>
+          <li class="tile"><a href="#who"><span class="tile__value" data-k="indep">96%</span><span class="tile__label">From independent researchers</span></a></li>
+          <li class="tile"><a href="#reach"><span class="tile__value" data-k="countries">35</span><span class="tile__label">Countries</span></a></li>
+          <li class="tile"><a href="#reach"><span class="tile__value" data-k="institutions">84</span><span class="tile__label">Institutions</span></a></li>
+          <li class="tile"><a href="#papers"><span class="tile__value" data-k="published">9</span><span class="tile__label">Papers published or accepted <span class="tile__sub" data-k="review">+3 under review</span></span></a></li>
+          <li class="tile"><a href="#recognition"><span class="tile__value">2</span><span class="tile__label">Best Student Paper Awards, 2026</span></a></li>
+        </ul>
+      </section>
+
+      <!-- ============ 02 GROWTH ============ -->
+      <section class="doc-section" id="growth">
+        <p class="eyebrow"><span>02</span> Growth</p>
+        <h2>Citation growth</h2>
+        <p class="doc-section__sub" id="growth-sub">Google Scholar citations, recorded each time the total changes.</p>
+        <div class="viz-grid">
+          <figure class="viz">
+            <figcaption><b>Total citations over time</b><span id="line-note">Google Scholar total</span></figcaption>
+            <div class="viz__plot" id="line-chart"></div>
+            <details class="viz__table"><summary>Show as a table</summary><div class="table-wrap"><table class="doc-table"><caption class="sr-only">Total Google Scholar citations by date</caption><thead><tr><th scope="col">Date</th><th scope="col">Total citations</th></tr></thead><tbody id="line-table"></tbody></table></div></details>
+          </figure>
+          <figure class="viz">
+            <figcaption><b>New citations by year</b><span id="col-note">Google Scholar, by year the citing paper appeared</span></figcaption>
+            <div class="viz__plot" id="col-chart"></div>
+            <details class="viz__table"><summary>Show as a table</summary><div class="table-wrap"><table class="doc-table"><caption class="sr-only">Google Scholar citations by year</caption><thead><tr><th scope="col">Year</th><th scope="col">Citations</th></tr></thead><tbody id="col-table"></tbody></table></div></details>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ 03 WHO ============ -->
+      <section class="doc-section" id="who">
+        <p class="eyebrow"><span>03</span> Independence</p>
+        <h2>Who cites my work</h2>
+        <p class="doc-section__sub">A citation from my own team says less than one from a group I've never worked with. Each citing paper is checked against my author list and every co-author I've published with.</p>
+        <div class="who">
+          <p class="who__hero"><span class="who__num" id="who-num">96%</span><span id="who-text">of the papers citing my work come from researchers with no shared authorship and no shared institution.</span></p>
+          <div class="segbar" id="segbar" role="img" aria-label="Citing papers by relationship"></div>
+          <ul class="legend" id="who-legend"></ul>
+        </div>
+        <dl class="defs" id="who-defs">
+          <div><dt>Independent</dt><dd>No author of the citing paper has published with me, and none is at the University of Alabama or Mississippi State University.</dd></div>
+          <div><dt>Co-author</dt><dd>An author of the cited paper is also an author of the citing paper.</dd></div>
+          <div><dt>Self-citation</dt><dd>I am an author of the citing paper.</dd></div>
+          <div><dt>Other collaborator / same institution</dt><dd>Someone I've published with on a different paper, or a colleague at my institution. Counted separately and never as independent.</dd></div>
+        </dl>
+      </section>
+
+      <!-- ============ 04 REACH ============ -->
+      <section class="doc-section" id="reach">
+        <p class="eyebrow"><span>04</span> Reach</p>
+        <h2>Where it's cited</h2>
+        <p class="doc-section__sub" id="reach-sub">Where the independent citing authors work. A paper with authors in two countries counts once in each.</p>
+        <ul class="minis" id="reach-minis"></ul>
+        <ol class="ranked" id="ranked" aria-label="Citing papers by country"></ol>
+        <button type="button" class="btn btn--ghost btn--sm ranked__more" id="ranked-more" hidden></button>
+      </section>
+
+      <!-- ============ 05 BUILDING ============ -->
+      <section class="doc-section" id="building">
+        <p class="eyebrow"><span>05</span> Use</p>
+        <h2>How others build on it</h2>
+        <p class="doc-section__sub">Most citations are background references. These are the ones where the citing authors engage with the work itself. Quotes are copied from the papers.</p>
+        <div id="extensions"></div>
+        <h3>Rated highly influential by Semantic Scholar</h3>
+        <p class="impact-note">Semantic Scholar flags a citation as highly influential when the citing paper relies on the cited work substantially, for example by citing it repeatedly or in its methods. Self-citations are excluded.</p>
+        <ul class="influential" id="influential"></ul>
+      </section>
+
+      <!-- ============ 06 PAPERS ============ -->
+      <section class="doc-section" id="papers">
+        <p class="eyebrow"><span>06</span> Publications</p>
+        <h2>Paper by paper</h2>
+        <p class="doc-section__sub">Select a column heading to sort. Google Scholar counts are usually higher than the indexed citing papers, because Scholar also counts theses, preprints and pages the open indexes don't cover.</p>
+        <div class="table-wrap">
+          <table class="doc-table impact-table" id="paper-table">
+            <caption class="sr-only">Citation impact of each paper. Column headings are buttons that sort the table.</caption>
+            <thead><tr>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="short">Paper</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="year">Year</button></th>
+              <th scope="col" aria-sort="none"><button type="button" data-sort="role">My role</button></th>
+              <th scope="col" aria-sort="descending" class="num"><button type="button" data-sort="scholar">Scholar citations</button></th>
+              <th scope="col" aria-sort="none" class="num"><button type="button" data-sort="citing">Citing papers indexed</button></th>
+              <th scope="col" aria-sort="none" class="num"><button type="button" data-sort="indep">Independent</button></th>
+              <th scope="col" aria-sort="none" class="num"><button type="button" data-sort="countries">Countries</button></th>
+            </tr></thead>
+            <tbody id="paper-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============ 07 CITING ============ -->
+      <section class="doc-section" id="citing">
+        <p class="eyebrow"><span>07</span> Evidence</p>
+        <h2>Every citing paper</h2>
+        <p class="doc-section__sub">The full list behind the numbers above, with links to each paper.</p>
+        <div class="filters">
+          <label class="field"><span>Search</span><input type="search" id="cite-q" placeholder="Title, author, institution or country" autocomplete="off"></label>
+          <label class="field"><span>Cites</span><select id="cite-paper"><option value="">Any of my papers</option></select></label>
+          <label class="field"><span>Relationship</span><select id="cite-class"><option value="">All</option></select></label>
+        </div>
+        <p class="filters__count" id="cite-count" role="status" aria-live="polite"></p>
+        <div class="table-wrap">
+          <table class="doc-table impact-table impact-table--citing">
+            <caption class="sr-only">Papers that cite Raj Patel's work</caption>
+            <thead><tr><th scope="col">Year</th><th scope="col">Citing paper</th><th scope="col">Cites</th><th scope="col">Where</th><th scope="col">Relationship</th></tr></thead>
+            <tbody id="cite-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============ 08 RECOGNITION ============ -->
+      <section class="doc-section" id="recognition">
+        <p class="eyebrow"><span>08</span> Recognition</p>
+        <h2>Awards and service</h2>
+        <div class="table-wrap">
+          <table class="doc-table">
+            <caption class="sr-only">Awards, with the paper, my role and links to the evidence</caption>
+            <thead><tr><th scope="col">Award</th><th scope="col">Paper</th><th scope="col">My role</th><th scope="col">Evidence</th></tr></thead>
+            <tbody>
+              <tr><td>Best Student Paper, IEEE CogMI 2026</td><td>The Value of Spike Timing: A Leakage-Resistant Benchmark of SNN Design Choices for Network Intrusion Detection</td><td>First author</td>
+                <td><a href="https://cogmi.ieee-cs.org/2026/awards/" target="_blank" rel="noopener">Conference awards page</a><br><a href="assets/docs/awards/CogMI-2026-Best-Student-Paper.pdf" target="_blank" rel="noopener">Certificate (PDF)</a></td></tr>
+              <tr><td>Best Student Paper, IEEE TPS 2026</td><td>Shortcut Learning in Early Intrusion Detection: Header Fingerprints Across Four Datasets</td><td>Co-author</td>
+                <td><a href="https://tps.ieee-cs.org/2026/awards/" target="_blank" rel="noopener">Conference awards page</a><br><a href="assets/docs/awards/TPS-2026-Best-Student-Paper.pdf" target="_blank" rel="noopener">Certificate (PDF)</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="impact-note">Peer reviewing and other service are listed under <a href="index.html#service">Service</a>.</p>
+      </section>
+
+      <!-- ============ METHOD ============ -->
+      <section class="doc-section" id="method">
+        <p class="eyebrow"><span>09</span> Method</p>
+        <h2>How these numbers are made</h2>
+        <ul class="checklist">
+          <li><b>Sources.</b> Citation totals, h-index and citations by year come from my <a href="https://scholar.google.com/citations?user=2qoIGecAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar profile</a>. My <a href="https://orcid.org/0009-0005-2398-9944" target="_blank" rel="noopener">ORCID iD is 0009-0005-2398-9944</a>. Citing papers, authors and affiliations come from <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> (CC0) and the <a href="https://www.semanticscholar.org" target="_blank" rel="noopener">Semantic Scholar</a> API. A few citations that neither index has picked up yet were checked by hand against the citing paper's reference list.</li>
+          <li><b>Counts are kept separate.</b> The sources cover different literature, so their numbers are never added together. A paper found in both indexes is listed once.</li>
+          <li><b>Independence is checked conservatively.</b> Authors are matched on last name and first initial, so a stranger who happens to share a co-author's name is counted as a collaborator, not as independent.</li>
+          <li><b>Locations</b> come from the citing authors' affiliations when the paper was published. Papers without affiliation data are left out of the country counts.</li>
+          <li><b>Updates.</b> Google Scholar numbers refresh daily and citing papers weekly, through a <a href="https://github.com/rajpatel-UA/rajpatel-ua.github.io/blob/main/scripts/update_impact.py" target="_blank" rel="noopener">public script</a>. The raw data is downloadable: <a href="assets/data/impact.json">citing papers (JSON)</a>, <a href="assets/data/citation-history.json">citation history (JSON)</a>.</li>
+          <li><b>Spotted an error?</b> Email <a href="mailto:rpatel38@ua.edu?subject=Research%20impact%20page">rpatel38@ua.edu</a> and I'll correct it.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <div class="viz-tip" id="viz-tip" aria-hidden="true" hidden></div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year">2026</span> Raj Patel · Tuscaloosa, Alabama</p>
+      <p class="footer__links"><a href="index.html">Home</a><a href="teaching.html">Teaching portfolio</a><a href="cv.html">CV</a><a href="impact.html" aria-current="page">Research impact</a><a href="index.html#contact">Contact</a><a href="accessibility.html">Accessibility</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js?v=20261214a" defer></script>
+  <script src="assets/js/impact.js?v=20261214a" defer></script>
+</body>
+</html>

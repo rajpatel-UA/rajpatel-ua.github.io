@@ -10,16 +10,23 @@ index.html                     # Home: about + bio, portfolio index, research, p
 cv.html                        # Curriculum vitae (web version; prints to the PDF below)
 research.html                  # Research statement (AI for healthcare enterprise cybersecurity)
 accessibility.html             # Accessibility statement (WCAG 2.2 AA target, features, how to report a barrier)
+impact.html                    # Research impact: citation growth, who cites the work, where, and how they use it
 teaching.html                  # Teaching portfolio: autobiography, toolkit, philosophy, CS 456 course
                                #       portfolio, sample lesson, demonstration video, student reviews
 assets/css/style.css           # Site styles, light and dark themes
 assets/css/doc.css             # CV / teaching page layout and print (PDF) styles
 assets/js/main.js              # Theme, motion toggle, nav, scroll-scene fallback, filters, dialogs, live Scholar numbers
 assets/data/scholar.json       # Citation stats, refreshed daily by the GitHub Action
+assets/data/citation-history.json  # One point each time the Scholar total changes (impact.html line chart)
+assets/data/impact-papers.json # Hand-kept list of my papers with their OpenAlex / Semantic Scholar IDs
+assets/data/impact-highlights.json # Hand-checked extensions (with quotes) and citing papers the indexes miss
+assets/data/impact.json        # Generated list of citing papers, classified and located
+assets/css/impact.css, assets/js/impact.js  # Impact page styles and charts (plain SVG, no libraries)
 assets/img/raj-cutout-*.avif/.webp  # Hero photo with the background removed (640/1000/1400 px)
 assets/docs/*.pdf              # Downloadable CV, research statement and teaching portfolio
-scripts/update_scholar.py      # Pulls the Google Scholar profile into scholar.json
-.github/workflows/scholar.yml  # Runs the script daily and commits changes
+scripts/update_scholar.py      # Pulls the Google Scholar profile into scholar.json and citation-history.json
+scripts/update_impact.py       # Pulls citing papers from OpenAlex and Semantic Scholar into impact.json
+.github/workflows/scholar.yml  # Runs update_scholar daily and update_impact on Mondays; commits changes
 .nojekyll                      # Serve files as-is (no Jekyll build)
 ```
 
@@ -32,6 +39,17 @@ The `Update Google Scholar stats` workflow runs every day (or on demand from the
 Google Scholar sometimes blocks cloud servers (HTTP 403). A blocked run shows a yellow warning and keeps the last good numbers. If the numbers go more than 10 days without being confirmed, the run fails (red), and GitHub emails you. To stop the blocks, add a free [SerpApi](https://serpapi.com) key as a repository secret named `SERPAPI_KEY` (Settings → Secrets and variables → Actions) and the script will use it as a fallback. Until then the site keeps showing the last good numbers.
 
 Run it locally with `python3 scripts/update_scholar.py`.
+
+## Research impact page
+
+`impact.html` reads four data files. Two are generated and two are kept by hand.
+
+- **`impact.json` (generated):** every paper that cites one of mine, merged from OpenAlex and Semantic Scholar by DOI or title. Each citing paper is classed as **self** (I'm an author), **coauthor** (an author of the cited paper wrote it), **collaborator** (someone I've published with), **institutional** (an author at Alabama or Mississippi State) or **independent**. Names match on last name and first initial, so a doubtful match counts against independence, not for it. Countries and institutions come from OpenAlex affiliations. The workflow refreshes it every Monday and re-stamps the date even when nothing changed. If either source is down, it keeps the last good file and date. Run it locally with `python3 scripts/update_impact.py` (about 90 seconds, no key needed).
+- **`citation-history.json` (generated):** `update_scholar.py` adds a point whenever the Scholar total changes.
+- **`impact-papers.json` (by hand):** my papers. When a paper is published, add or update its entry with its OpenAlex work ID (`W…`, search at openalex.org) and Semantic Scholar ID (`DOI:…` or `ARXIV:…`). Don't use the OpenAlex author profile to find them: it mixes in papers by a different Raj Patel and misses some of mine.
+- **`impact-highlights.json` (by hand):** `extensions` are papers that build on my work, with quotes copied word for word from the paper. `extra_citing` are citing papers the indexes miss, confirmed in the paper's reference list. Each needs a DOI.
+
+The award table and the overview tile for awards are plain HTML in `impact.html`.
 
 ## Updating
 

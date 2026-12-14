@@ -1,0 +1,1992 @@
+{
+ "updated": "2026-12-14",
+ "sources": "OpenAlex (CC0) and Semantic Scholar, plus citations verified by hand",
+ "countries": {
+  "AE": "United Arab Emirates",
+  "AU": "Australia",
+  "BD": "Bangladesh",
+  "BG": "Bulgaria",
+  "BR": "Brazil",
+  "CA": "Canada",
+  "CM": "Cameroon",
+  "CN": "China",
+  "CZ": "Czechia",
+  "DE": "Germany",
+  "ES": "Spain",
+  "FI": "Finland",
+  "FR": "France",
+  "GB": "United Kingdom",
+  "GR": "Greece",
+  "HK": "Hong Kong",
+  "ID": "Indonesia",
+  "IL": "Israel",
+  "IN": "India",
+  "IT": "Italy",
+  "JO": "Jordan",
+  "JP": "Japan",
+  "KR": "South Korea",
+  "MA": "Morocco",
+  "MO": "Macao",
+  "NL": "Netherlands",
+  "NO": "Norway",
+  "RO": "Romania",
+  "RU": "Russia",
+  "SA": "Saudi Arabia",
+  "SE": "Sweden",
+  "SG": "Singapore",
+  "TR": "Türkiye",
+  "US": "United States",
+  "ZA": "South Africa"
+ },
+ "citing": [
+  {
+   "title": "A Practical Conceptual AI-Driven Framework for Cybersecurity Threat Detection and Secure Deployment",
+   "year": 2026,
+   "venue": "International Conference on Computational Intelligence Approaches and Applications (ICCIAA)",
+   "doi": "10.1109/icciaa68481.2026.11543886",
+   "url": "https://doi.org/10.1109/icciaa68481.2026.11543886",
+   "authors": [
+    "Albara W. Awajan",
+    "Sara Shatnawi",
+    "Jawaher Alsaket"
+   ],
+   "institutions": [
+    "Al-Balqa Applied University",
+    "Jordan University of Science and Technology"
+   ],
+   "countries": [
+    "JO"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": true,
+   "class": "independent"
+  },
+  {
+   "title": "A Practical Multi-Phase Framework for Implementing MLOps in Enterprise Environments: A Review",
+   "year": 2026,
+   "venue": "International Conference on AI Innovations and Industry (ICAIII)",
+   "doi": "10.1109/icaiii69475.2026.11521210",
+   "url": "https://doi.org/10.1109/icaiii69475.2026.11521210",
+   "authors": [
+    "Abdulaziz Alblwi"
+   ],
+   "institutions": [
+    "Taibah University"
+   ],
+   "countries": [
+    "SA"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "A review of AI and machine learning applications in manufacturing processes",
+   "year": 2026,
+   "venue": "Journal of Intelligent Manufacturing",
+   "doi": "10.1007/s10845-026-02826-2",
+   "url": "https://doi.org/10.1007/s10845-026-02826-2",
+   "authors": [
+    "Mohamed El Amine Gorine",
+    "Lyès Nechak",
+    "Mohamed Najib Ichchou",
+    "Yann Pichenot"
+   ],
+   "institutions": [
+    "Laboratoire de Tribologie et Dynamique des Systèmes",
+    "Valeo (France)",
+    "École Centrale de Lyon"
+   ],
+   "countries": [
+    "FR"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "A Scoping Review of Agentic AI: Applications, Emerging Trends, Risks & Future Directions",
+   "year": 2026,
+   "venue": "Electronics",
+   "doi": "10.3390/electronics15215024",
+   "url": "https://doi.org/10.3390/electronics15215024",
+   "authors": [
+    "Anoop Yadav",
+    "Leonard Chukwualuka Nnadi",
+    "Chukwuemeka Paul Isiwu",
+    "Ikechukwu Samuel Okechukwu",
+    "Yutaka Watanobe"
+   ],
+   "institutions": [
+    "University of Aizu"
+   ],
+   "countries": [
+    "JP"
+   ],
+   "cites": [
+    "irsda"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "A Security-Oriented Lifecycle Model for Large Language Model Systems",
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "doi": "10.1007/978-3-032-37218-5_24",
+   "url": "https://doi.org/10.1007/978-3-032-37218-5_24",
+   "authors": [
+    "Eleftherios Batzolis",
+    "George Drosatos",
+    "Vassilis Katsouros",
+    "Konstantinos Rantos"
+   ],
+   "institutions": [
+    "Athena Research and Innovation Center In Information Communication & Knowledge Technologies",
+    "Democritus University of Thrace",
+    "Institute for Language and Speech Processing"
+   ],
+   "countries": [
+    "GR"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "A Systematic Review of MLOps Tools: Tool Adoption, Lifecycle Coverage, and Critical Insights",
+   "year": 2026,
+   "venue": "IEEE/ACM International Conference on AI Engineering – Software Engineering for AI (CAIN)",
+   "doi": "10.1145/3793653.3793785",
+   "url": "https://doi.org/10.1145/3793653.3793785",
+   "authors": [
+    "Zakkarija Micallef",
+    "Keerthiga Rajenthiram",
+    "Ilias Gerostathopoulos"
+   ],
+   "institutions": [
+    "Vrije Universiteit Amsterdam"
+   ],
+   "countries": [
+    "NL"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Adversarial Machine Learning: A 20-Year Survey of Attacks, Defenses, and Standards",
+   "year": 2026,
+   "venue": "IEEE Access",
+   "doi": "10.1109/access.2026.3690620",
+   "url": "https://doi.org/10.1109/access.2026.3690620",
+   "authors": [
+    "Benhur Tekeste",
+    "Khalil Al-Hussaeni",
+    "Benjamin C. M. Fung",
+    "Ibtesam Mohammed Alawadhi",
+    "Claude Fachkha"
+   ],
+   "institutions": [
+    "Dubai Police Academy",
+    "McGill University",
+    "Rochester Institute of Technology",
+    "Rochester Institute of Technology - Dubai",
+    "University of Dubai"
+   ],
+   "countries": [
+    "AE",
+    "CA",
+    "US"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": true,
+   "class": "independent"
+  },
+  {
+   "title": "An Agentic AI Approach for Autonomous Detection and Containment of Emerging Cloud Threats",
+   "year": 2026,
+   "venue": "Lecture notes in networks and systems",
+   "doi": "10.1007/978-3-032-38815-5_31",
+   "url": "https://doi.org/10.1007/978-3-032-38815-5_31",
+   "authors": [
+    "S. B. Nandeeswar",
+    "R. Nagaraja",
+    "Ramesh Shahabadkar"
+   ],
+   "institutions": [],
+   "countries": [
+    "IN"
+   ],
+   "cites": [
+    "irsda"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Architecting AI for Compliance: Integrating EU AI Act Principles with MITRE ATLAS Threat Models",
+   "year": 2026,
+   "venue": "Communications in computer and information science",
+   "doi": "10.1007/978-981-92-0068-9_21",
+   "url": "https://doi.org/10.1007/978-981-92-0068-9_21",
+   "authors": [
+    "Tomas Valenta",
+    "Jiri Novotny",
+    "Josef Horálek"
+   ],
+   "institutions": [
+    "University of Hradec Králové"
+   ],
+   "countries": [
+    "CZ"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Assessing Neuromorphic Viability for IoT Intrusion Detection: Distinguishing Standalone Classification, Selective Routing, and Non-Spiking Baseline Parity",
+   "year": 2026,
+   "venue": "2026 International Conference on Emerging Trends in Engineering and Computing (ETECOM)",
+   "doi": "10.1109/etecom71863.2026.11811286",
+   "url": "https://doi.org/10.1109/etecom71863.2026.11811286",
+   "authors": [
+    "Fraz Yousaf",
+    "Luca Veltri",
+    "Taimur Bakhshi",
+    "Gabriele Penzotti",
+    "Francesco Zanichelli"
+   ],
+   "institutions": [
+    "Birkbeck, University of London",
+    "University of London",
+    "University of Parma"
+   ],
+   "countries": [
+    "GB",
+    "IT"
+   ],
+   "cites": [
+    "snn"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Autonomous Security Agents in Cloud Environments: Leveraging Machine Learning and Agentic AI",
+   "year": 2026,
+   "venue": "Journal of Intelligent Decision Making and Information Science",
+   "doi": "10.17762/jidmis.v3.4162",
+   "url": "https://doi.org/10.17762/jidmis.v3.4162",
+   "authors": [
+    "Madhuri Kovoor"
+   ],
+   "institutions": [
+    "Anurag University"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cites": [
+    "agentra"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "CAPTURE: A Stakeholder-Centered Iterative MLOps Lifecycle",
+   "year": 2026,
+   "venue": "Applied Sciences",
+   "doi": "10.3390/app16031264",
+   "url": "https://doi.org/10.3390/app16031264",
+   "authors": [
+    "Michał Słupczyński",
+    "René Reiners",
+    "Stefan Decker"
+   ],
+   "institutions": [
+    "Fraunhofer Institute for Applied Information Technology",
+    "RWTH Aachen University"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Conjunctive Poisoning in AI Supply-Chain Applications",
+   "year": 2026,
+   "venue": "arXiv.org",
+   "doi": "10.48550/arxiv.2608.15913",
+   "url": "https://doi.org/10.48550/arxiv.2608.15913",
+   "authors": [
+    "Nokimul Hasan Arif",
+    "Qian Lou",
+    "Meng Zheng"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Connecting the Dots in Agentic AI Security: A Cross-Dimensional Threat Taxonomy, Evaluation Maturity, and Open Challenges",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2609.23894",
+   "url": "https://doi.org/10.48550/arxiv.2609.23894",
+   "authors": [
+    "Heewon Baek",
+    "Alsharif Abuadbba",
+    "Kristen Moore",
+    "Hyoungshick Kim",
+    "Surya Nepal"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "agenticcyops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Cybersecurity architecture principles for artificial intelligence systems: A conceptual study",
+   "year": 2026,
+   "venue": "South African Computer Journal",
+   "doi": "10.18489/sacjv38i2/26321",
+   "url": "https://doi.org/10.18489/sacjv38i2/26321",
+   "authors": [
+    "Zoran Mitrović",
+    "Surendra Colin Thakur"
+   ],
+   "institutions": [
+    "University of South Africa"
+   ],
+   "countries": [
+    "ZA"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Delayed Backdoor Attacks: Exploring the Temporal Dimension as a New Attack Surface in Pre-Trained Models",
+   "year": 2026,
+   "venue": "SSRN Electronic Journal",
+   "doi": "10.2139/ssrn.6506542",
+   "url": "https://doi.org/10.2139/ssrn.6506542",
+   "authors": [
+    "Zikang Ding",
+    "Haomiao Yang",
+    "Meng Hao",
+    "Wenbo Jiang",
+    "Kunlan Xiang",
+    "Runmeng Du",
+    "Yijing Liu",
+    "Ruichen Zhang",
+    "Dusit Niyato"
+   ],
+   "institutions": [
+    "Nanyang Technological University",
+    "Singapore Management University",
+    "Xi'an Polytechnic University"
+   ],
+   "countries": [
+    "CN",
+    "SG"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Design of a Security Framework for Multi-Agent Systems Based on Model Context Protocol in SOC Environments",
+   "year": 2026,
+   "venue": "Applied Sciences",
+   "doi": "10.3390/app16167915",
+   "url": "https://doi.org/10.3390/app16167915",
+   "authors": [
+    "Rodrigo Tavares de Pina Simões",
+    "Xavier A. Larriva-Novo",
+    "Carmen Sánchez-Zas",
+    "Víctor A. Villagrá",
+    "Andrés Marín"
+   ],
+   "institutions": [
+    "Universidad Politécnica de Madrid"
+   ],
+   "countries": [
+    "ES"
+   ],
+   "cites": [
+    "agenticcyops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Designing Security into the Medical Device Life Cycle",
+   "year": 2026,
+   "venue": "Wiley eBooks",
+   "doi": "10.1002/9781394433711.ch7",
+   "url": "https://doi.org/10.1002/9781394433711.ch7",
+   "authors": [
+    "Rebecca M. Basta",
+    "Waqar Anwar"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "DevOpsAD: Image Anomaly Detection Development for Productive Robots",
+   "year": 2026,
+   "venue": "Electronics 15(24), 5865",
+   "url": "https://doi.org/10.3390/electronics15245865",
+   "authors": [
+    "Firas Zoghlami",
+    "Dena Bazazian",
+    "Giovanni Luca Masala",
+    "Mario Gianni",
+    "Asiya Khan"
+   ],
+   "institutions": [
+    "University of Plymouth",
+    "University of Kent",
+    "University of Liverpool"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "doi": "10.3390/electronics15245865",
+   "sources": [
+    "Verified by hand"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Digital Payment Security and Fraud Prevention in Peer to Peer Payment Systems",
+   "year": 2026,
+   "venue": "Startupreneur Business Digital (SABDA Journal)",
+   "doi": "10.33050/sabda.v5i2.1190",
+   "url": "https://doi.org/10.33050/sabda.v5i2.1190",
+   "authors": [
+    "Harlis Setiyowati",
+    "Neil Lawrence",
+    "Riya Widayanti"
+   ],
+   "institutions": [
+    "Universitas Budi Luhur",
+    "Universitas Esa Unggul"
+   ],
+   "countries": [
+    "ID"
+   ],
+   "cites": [
+    "p2p"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Evaluating the NIST Bugs Framework Against CWE as a Successor for Automated Vulnerability Classification",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2609.16433",
+   "url": "https://doi.org/10.48550/arxiv.2609.16433",
+   "authors": [
+    "Md Nazmul Hoque",
+    "Shaswata Mitra",
+    "Subash Neupane",
+    "Sudip Mittal",
+    "Shahram Rahimi"
+   ],
+   "institutions": [
+    "University of Alabama"
+   ],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "agentic-survey",
+    "agentra"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "coauthor"
+  },
+  {
+   "title": "Explainable AI: Building Trustworthy Deep Learning Systems",
+   "year": 2026,
+   "venue": "CRC Press eBooks",
+   "doi": "10.1201/9781003630241",
+   "url": "https://doi.org/10.1201/9781003630241",
+   "authors": [
+    "D. Jeya Mala",
+    "Subramaniam Ganesan"
+   ],
+   "institutions": [
+    "Oakland University"
+   ],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Exploring Large Language Model Operations (LLMOps) and Related Challenges in Production Environments: A Systematic Mapping Study",
+   "year": 2026,
+   "venue": "Lecture notes in computer science",
+   "doi": "10.1007/978-3-032-45954-1_20",
+   "url": "https://doi.org/10.1007/978-3-032-45954-1_20",
+   "authors": [
+    "Ullas Chowdhury",
+    "Woubshet Behutiye"
+   ],
+   "institutions": [
+    "University of Oulu"
+   ],
+   "countries": [
+    "FI"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Formalizing Model Selection in LLMOps: A Systematic UML-Based Process Model",
+   "year": 2026,
+   "venue": "International Conference on Software and Data Technologies",
+   "doi": "10.5220/0015232600004088",
+   "url": "https://doi.org/10.5220/0015232600004088",
+   "authors": [
+    "Maria Chernigovskaya",
+    "Abdulrahman Nahhas",
+    "Christian Haertel",
+    "Christian Daase",
+    "K. Turowski"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "From Centralized to Distributed Intelligence: Comparative Study of ML Frameworks for Large-Scale Applications",
+   "year": 2026,
+   "venue": "Advances in computational intelligence and robotics book series",
+   "doi": "10.4018/979-8-3373-7082-8.ch014",
+   "url": "https://doi.org/10.4018/979-8-3373-7082-8.ch014",
+   "authors": [
+    "Nidhi Krushnakumar Sarwe",
+    "Gitanjali R. Shinde",
+    "Grishma Bhobate",
+    "Sonal Fatangare",
+    "Riddhi Mirajkar",
+    "Prashant R. Anerao"
+   ],
+   "institutions": [
+    "Vishwakarma Institute of Technology"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "From DevOps to XOps: an agent-driven reference architecture for autonomous enterprise operations",
+   "year": 2026,
+   "venue": "Scientific Reports",
+   "doi": "10.1038/s41598-026-71189-8",
+   "url": "https://doi.org/10.1038/s41598-026-71189-8",
+   "authors": [
+    "Mete KÖSE",
+    "Ecir Uğur Küçüksille"
+   ],
+   "institutions": [
+    "Süleyman Demirel Üniversitesi"
+   ],
+   "countries": [
+    "TR"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "From Science to Production: A Systematic Framework for Operationalizing and Governing Machine Learning Models",
+   "year": 2026,
+   "venue": "IEEE International Conference on AI in Cybersecurity (ICAIC)",
+   "doi": "10.1109/icaic67076.2026.11395661",
+   "url": "https://doi.org/10.1109/icaic67076.2026.11395661",
+   "authors": [
+    "Vamshi Krishna Pamula"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": true,
+   "class": "independent"
+  },
+  {
+   "title": "Improving Google A2A Protocol: Protecting Sensitive Data and Mitigating Unintended Harms in Multi-Agent Systems",
+   "year": 2026,
+   "venue": "ACM Transactions on Software Engineering and Methodology",
+   "doi": "10.1145/3821216",
+   "url": "https://doi.org/10.1145/3821216",
+   "authors": [
+    "Yedidel Louck",
+    "Ariel Stulman",
+    "Amit Z. Dvir"
+   ],
+   "institutions": [
+    "Ariel University",
+    "Jerusalem College of Technology"
+   ],
+   "countries": [
+    "IL"
+   ],
+   "cites": [
+    "agenticcyops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Key principles for building an MLOps information security subsystem",
+   "year": 2026,
+   "venue": "The Herald of the Siberian State University of Telecommunications and Information Science",
+   "doi": "10.55648/1998-6920-2026-20-2-77-92",
+   "url": "https://doi.org/10.55648/1998-6920-2026-20-2-77-92",
+   "authors": [
+    "Dmitry Viktorovich Nagibin",
+    "Andrey N. Kokoulin",
+    "A. A. Yuzhakov"
+   ],
+   "institutions": [
+    "Perm National Research Polytechnic University"
+   ],
+   "countries": [
+    "RU"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Learned Surrogates of Three-Dimensional Magnetohydrodynamic Turbulence",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2611.01356",
+   "url": "https://doi.org/10.48550/arxiv.2611.01356",
+   "authors": [
+    "Semih Kacmaz",
+    "Eliu A. Huerta"
+   ],
+   "institutions": [
+    "National Center for Supercomputing Applications",
+    "University of Illinois Urbana-Champaign"
+   ],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "attractor"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "LLM-Augmented MLOps: A Framework for Addressing Structural Limitations of ML Pipelines Through Generative AI",
+   "year": 2026,
+   "venue": "International Conference on Information Technology Research and Innovation (ICITRI)",
+   "doi": "10.1109/icitri71999.2026.11751270",
+   "url": "https://doi.org/10.1109/icitri71999.2026.11751270",
+   "authors": [
+    "Ichraq Essadeq",
+    "Saïd Nouh",
+    "Khalid Kandali"
+   ],
+   "institutions": [
+    "University of Hassan II Casablanca"
+   ],
+   "countries": [
+    "MA"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Machine Learning Operations (MLOps) e infraestrutura de soluções",
+   "year": 2026,
+   "venue": "Cegraf UFG eBooks",
+   "doi": "10.63756/cegrafufg.mac.ebook.978-85-495-1301-4/2026",
+   "url": "https://doi.org/10.63756/cegrafufg.mac.ebook.978-85-495-1301-4/2026",
+   "authors": [
+    "Sávio Salvarino Teles de Oliveira",
+    "Leonardo Afonso Amorim",
+    "Renata Dutra Braga",
+    "Taciana Novo Kudo",
+    "Ricardo Augusto Pereira Franco",
+    "Luciana de Oliveira Berretta",
+    "Arlindo Rodrigues Galvão Filho"
+   ],
+   "institutions": [
+    "Universidade Federal de Goiás"
+   ],
+   "countries": [
+    "BR"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Machine Learning-Based Malware Detection: A Systematic Review",
+   "year": 2026,
+   "venue": "International Journal of Sciences and Innovation Engineering",
+   "doi": "10.70849/ijsci03022686331",
+   "url": "https://doi.org/10.70849/ijsci03022686331",
+   "authors": [
+    "Kapil Kumar",
+    "Kiranbhai Ramabhai Dodiya",
+    "Parmar Bhaveshkumar R",
+    "Parvesh Sharma",
+    "Pathan Faisalkhan N"
+   ],
+   "institutions": [
+    "Gujarat University"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Maintainable AI and Software Engineering for Cybersecurity",
+   "year": 2026,
+   "venue": "Advances in computational intelligence and robotics book series",
+   "doi": "10.4018/979-8-2600-3985-4.ch003",
+   "url": "https://doi.org/10.4018/979-8-2600-3985-4.ch003",
+   "authors": [
+    "Md Amir Hamja"
+   ],
+   "institutions": [
+    "Daffodil International University"
+   ],
+   "countries": [
+    "BD"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Managing the Evolution of GenAI-enabled Software:Towards Effective Generative AI Operations Practices",
+   "year": 2026,
+   "venue": "IEEE International Conference on Software Maintenance (ICSM)",
+   "doi": "10.1109/icsme67971.2026.00162",
+   "url": "https://doi.org/10.1109/icsme67971.2026.00162",
+   "authors": [
+    "Jeevanthi Panawala"
+   ],
+   "institutions": [
+    "Blekinge Institute of Technology"
+   ],
+   "countries": [
+    "SE"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "MLOps Best Practices and Emerging Trends: Toward Reliable and Governed ML Systems",
+   "year": 2026,
+   "venue": "International Symposium on Multidisciplinary Studies and Innovative Technologies (ISMSIT)",
+   "doi": "10.1109/ismsit70758.2026.11807501",
+   "url": "https://doi.org/10.1109/ismsit70758.2026.11807501",
+   "authors": [
+    "Nikolay Yordanov"
+   ],
+   "institutions": [
+    "Technical University of Sofia"
+   ],
+   "countries": [
+    "BG"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": true,
+   "class": "independent"
+  },
+  {
+   "title": "MLOps Framework for Fault Diagnosis in Air Conditioners Using Field Noise",
+   "year": 2026,
+   "venue": "PHM Society Asia-Pacific Conference",
+   "doi": "10.36001/phmap.2025.v5i1.4511",
+   "url": "https://doi.org/10.36001/phmap.2025.v5i1.4511",
+   "authors": [
+    "SangUk Son",
+    "Yoojeong Noh",
+    "Sunhwa Park",
+    "Jangwoo Lee"
+   ],
+   "institutions": [
+    "LG (South Korea)",
+    "Pusan National University"
+   ],
+   "countries": [
+    "KR"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "MLOps para Empresas: Elaboração e Avaliação de um Guia de Boas Práticas",
+   "year": 2026,
+   "venue": "DSpace (Federal University of Santa Catarina)",
+   "doi": "",
+   "url": "https://openalex.org/W7213573013",
+   "authors": [
+    "Kamilly Victória Ruseler"
+   ],
+   "institutions": [
+    "Universidade Federal de Santa Catarina"
+   ],
+   "countries": [
+    "BR"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "NC-DHT: Designing DHT for Blockchain systems: Robustness and Anonymity",
+   "year": 2026,
+   "venue": "Cluster Computing",
+   "doi": "10.1007/s10586-026-06101-0",
+   "url": "https://doi.org/10.1007/s10586-026-06101-0",
+   "authors": [
+    "Lewis Tseng",
+    "Kritee Neupane",
+    "Lokesh Ambarapu",
+    "Moayad Aloqaily"
+   ],
+   "institutions": [
+    "Clark University",
+    "United Arab Emirates University",
+    "University of Massachusetts Lowell"
+   ],
+   "countries": [
+    "AE",
+    "US"
+   ],
+   "cites": [
+    "p2p"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Non-intrusive copyright auditing in DNN-based AI systems: A lifecycle-oriented survey",
+   "year": 2026,
+   "venue": "Journal of Information and Intelligence",
+   "doi": "10.1016/j.jiixd.2026.07.001",
+   "url": "https://doi.org/10.1016/j.jiixd.2026.07.001",
+   "authors": [
+    "Hongqiao Chen",
+    "Fan Ye",
+    "Baiqun Shao",
+    "Wenxi Chang",
+    "Jie Jin",
+    "Xuyang Mao",
+    "Cheng Huang"
+   ],
+   "institutions": [
+    "Fudan University",
+    "Xidian University"
+   ],
+   "countries": [
+    "CN"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Quality Model for Machine Learning Components",
+   "year": 2026,
+   "venue": "IEEE/ACM International Conference on AI Engineering – Software Engineering for AI (CAIN)",
+   "doi": "10.1145/3793653.3793783",
+   "url": "https://doi.org/10.1145/3793653.3793783",
+   "authors": [
+    "Grace A. Lewis",
+    "Rachel Brower–Sinning",
+    "Robert Edman",
+    "İpek Özkaya",
+    "Sebastián Echeverría",
+    "Alex Derr",
+    "Collin Beaudoin",
+    "Katherine R. Maffey"
+   ],
+   "institutions": [
+    "Carnegie Mellon University",
+    "Fairfield University",
+    "Software Engineering Institute"
+   ],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Reframing LLM Agent Security as an Agent-Human Interaction Problem",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2605.24309",
+   "url": "https://doi.org/10.48550/arxiv.2605.24309",
+   "authors": [
+    "Peiran Wang",
+    "Ying Li",
+    "Yuan Tian"
+   ],
+   "institutions": [
+    "University of California, Los Angeles"
+   ],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "llmz"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Robust Industrial Cyber Physical Classification Using Neuromorphic Temporal Embeddings and Hybrid SNN XGBoost Under Machine Unlearning Attacks",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2609.09564",
+   "url": "https://doi.org/10.48550/arxiv.2609.09564",
+   "authors": [
+    "Ammar Mansoor Kamoona",
+    "Sajad Koushkbaghi",
+    "Mahdi Jalili",
+    "Peter McTaggart",
+    "Xinghuo Yu"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "snn"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "SemGuard: A Hierarchical Shared Semantic Intelligence Architecture for Secure LLM Systems",
+   "year": 2026,
+   "venue": "2026 IEEE World AI IoT Congress (AIIoT)",
+   "doi": "10.1109/aiiot68874.2026.11569137",
+   "url": "https://doi.org/10.1109/aiiot68874.2026.11569137",
+   "authors": [
+    "Nino Gvazava",
+    "Rasib Khan"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "irsda"
+   ],
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Signing the Transaction but Not the Decision: Whisper Attacks and a Binding Defense for AP2",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2609.11757",
+   "url": "https://doi.org/10.48550/arxiv.2609.11757",
+   "authors": [
+    "Yedidel Louck",
+    "Amit Z. Dvir",
+    "Ariel Stulman"
+   ],
+   "institutions": [
+    "Ariel University",
+    "Jerusalem College of Technology"
+   ],
+   "countries": [
+    "IL"
+   ],
+   "cites": [
+    "llmz"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "SOC-in-a-Box: A Multi-Agent LLM-Based Security Operations Center for Threat Detection and Automated Incident Response",
+   "year": 2026,
+   "venue": "International Research Journal on Advanced Engineering Hub (IRJAEH)",
+   "doi": "10.47392/irjaeh.2026.0684",
+   "url": "https://doi.org/10.47392/irjaeh.2026.0684",
+   "authors": [
+    "Disha S",
+    "Pallavi U",
+    "Devika Krishnan A"
+   ],
+   "institutions": [
+    "Atria Institute of Technology"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cites": [
+    "agenticcyops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Sybil-TraceGuard: Traceability-enhanced Sybil Guardian for Connected and Autonomous Vehicles Using Dynamic Semi-supervised GNN",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2609.19791",
+   "url": "https://doi.org/10.48550/arxiv.2609.19791",
+   "authors": [
+    "Qian Xu",
+    "Jiaxun Zhang",
+    "Chengyue Wang",
+    "Zhenning Li"
+   ],
+   "institutions": [
+    "University of Macau"
+   ],
+   "countries": [
+    "MO"
+   ],
+   "cites": [
+    "p2p"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "The Context Flywheel: Growing an Enterprise Security Brain from Its Own Investigations",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2611.40842",
+   "url": "https://doi.org/10.48550/arxiv.2611.40842",
+   "authors": [
+    "Boris Plotnikov",
+    "Ben Benhemo",
+    "Gal Engelberg",
+    "Leon Goldberg"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "agenticcyops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "The Landscape of Prompt Injection Threats in LLM Agents: From Taxonomy to Analysis",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2602.10453",
+   "url": "https://doi.org/10.48550/arxiv.2602.10453",
+   "authors": [
+    "Peiran Wang",
+    "Xinfeng Li",
+    "Chong Xiang",
+    "Jinghuai Zhang",
+    "Ying Li",
+    "Lixia Zhang",
+    "Xiaofeng Wang",
+    "Yuan Tian"
+   ],
+   "institutions": [
+    "Nanyang Technological University",
+    "Nvidia (United States)",
+    "University of California, Los Angeles"
+   ],
+   "countries": [
+    "SG",
+    "US"
+   ],
+   "cites": [
+    "llmz"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Toward Federated AI: Integrating Reliable Training, Automated Deployment, and Secure Inference",
+   "year": 2026,
+   "venue": "NVA (Nasjonalt vitenarkiv)",
+   "doi": "",
+   "url": "https://openalex.org/W7236868158",
+   "authors": [
+    "Jungwon Seo"
+   ],
+   "institutions": [
+    "University of Stavanger"
+   ],
+   "countries": [
+    "NO"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Toward Secure LLM Agents: Threat Surfaces, Attacks, Defenses, and Evaluation",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2606.10749",
+   "url": "https://doi.org/10.48550/arxiv.2606.10749",
+   "authors": [
+    "Yuchen Ling",
+    "Shengcheng Yu",
+    "Zhenyu Chen",
+    "Chunrong Fang"
+   ],
+   "institutions": [
+    "Nanjing University",
+    "State Key Laboratory of New Technology of Computer Software",
+    "Technical University of Munich"
+   ],
+   "countries": [
+    "CN",
+    "DE"
+   ],
+   "cites": [
+    "agenticcyops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Towards Collaborative Intelligence: A Roadmap of Multi-Agent Collaboration",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2612.11426",
+   "url": "https://doi.org/10.48550/arxiv.2612.11426",
+   "authors": [
+    "Yuanyu Fu",
+    "Ruicheng Ma",
+    "Yuyuan Feng",
+    "Nanqing Wang",
+    "Chenyang Wang",
+    "Changrui Zhang",
+    "Haoyu Dou",
+    "Yilin Xiao",
+    "Juan Chen",
+    "Jiapu Wang",
+    "Cunquan Qu",
+    "Qi Wang",
+    "Xin Wang",
+    "Xiao Huang",
+    "Qinggang Zhang†",
+    "Yi Chang"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "rules-end"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Trustworthy Distributed Machine Learning in Cloud-Edge-IoT Systems: A Heterogeneity-Aware Survey of Security, Privacy, and Robustness",
+   "year": 2026,
+   "venue": "IEEE Internet of Things Journal",
+   "doi": "10.1109/jiot.2026.3742225.",
+   "url": "https://doi.org/10.1109/jiot.2026.3742225.",
+   "authors": [
+    "Long Dang",
+    "Ali Alfatemi",
+    "Kai-Qi Xiong",
+    "Mohammed Aledhari",
+    "Abdellah Chehri",
+    "Shawqi Al-Maliki",
+    "M. Rahouti"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Vulnerable Models in the AI Supply Chain: An Empirical Study of Adoption, Propagation, and Usage Patterns",
+   "year": 2026,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2610.12893",
+   "url": "https://doi.org/10.48550/arxiv.2610.12893",
+   "authors": [
+    "The Anh Nguyen",
+    "Triet Huynh Minh Le",
+    "Muhammad Ali Babar"
+   ],
+   "institutions": [
+    "Adelaide University"
+   ],
+   "countries": [
+    "AU"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Совершенствование стратегического планирования с помощью ИИ",
+   "year": 2026,
+   "venue": "Foresight-Russia",
+   "doi": "10.17323/fstig.2026.29810",
+   "url": "https://doi.org/10.17323/fstig.2026.29810",
+   "authors": [
+    "Valery Mfondoum",
+    "Mylène Noubi Tchatchoua",
+    "Homère Ngandam",
+    "Ibrahim Mfombie"
+   ],
+   "institutions": [
+    "American Statistical Association",
+    "Centre d'Études et de Recherches sur le Développement International",
+    "Université de Yaoundé I"
+   ],
+   "countries": [
+    "CM",
+    "FR",
+    "US"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "An MLOps Maturity Model for Retail Organizations and Transition Criteria Between Levels",
+   "year": 2025,
+   "venue": "The American Journal of Engineering And Technology",
+   "doi": "10.37547/tajet/volume07issue11-09",
+   "url": "https://doi.org/10.37547/tajet/volume07issue11-09",
+   "authors": [
+    "Venkatesh Gundu"
+   ],
+   "institutions": [],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Bridging Prototyping and Production: A Systems-Level Study of ML Workflow Standardization in Enterprise AI Adoption",
+   "year": 2025,
+   "venue": "International Journal of Computational and Experimental Science and Engineering",
+   "doi": "10.22399/ijcesen.5364",
+   "url": "https://doi.org/10.22399/ijcesen.5364",
+   "authors": [
+    "Karan Nisar"
+   ],
+   "institutions": [
+    "University at Buffalo, State University of New York"
+   ],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Building AI-Ready DevOps Platforms: Operationalizing SageMaker and Bedrock in a Multi-Tenant Cloud",
+   "year": 2025,
+   "venue": "International Conference on Electronic Circuits and Signaling Technologies (ICECST)",
+   "doi": "10.1109/icecst66106.2025.11307479",
+   "url": "https://doi.org/10.1109/icecst66106.2025.11307479",
+   "authors": [
+    "Sandeep Reddy Bobbala"
+   ],
+   "institutions": [],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Cloud-Native AI Solutions: Transforming enterprise application development",
+   "year": 2025,
+   "venue": "World Journal of Advanced Research and Reviews",
+   "doi": "10.30574/wjarr.2025.26.1.1402",
+   "url": "https://doi.org/10.30574/wjarr.2025.26.1.1402",
+   "authors": [
+    "Pradeep Kiran Verravalli"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "influential": true,
+   "class": "independent"
+  },
+  {
+   "title": "Defending Against Generative AI Threats",
+   "year": 2025,
+   "venue": "Wiley eBooks",
+   "doi": "10.1002/9781394368532.ch6",
+   "url": "https://doi.org/10.1002/9781394368532.ch6",
+   "authors": [
+    "Shaila Rana",
+    "Rhonda Chicone"
+   ],
+   "institutions": [],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Designing Secure and Compliant MLOps Pipelines for Financial Services using AWS SageMaker and Terraform",
+   "year": 2025,
+   "venue": "International Conference on Smart Electronics and Communication (ICOSEC)",
+   "doi": "10.1109/icosec67334.2025.11459630",
+   "url": "https://doi.org/10.1109/icosec67334.2025.11459630",
+   "authors": [
+    "Sandeep Reddy Bobbala"
+   ],
+   "institutions": [],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "From Laboratory State into Production: Automating Hyperspectral Image Classification through MLOps",
+   "year": 2025,
+   "venue": "IEEE International Conference on Tools with Artificial Intelligence (ICTAI)",
+   "doi": "10.1109/ictai66417.2025.00076",
+   "url": "https://doi.org/10.1109/ictai66417.2025.00076",
+   "authors": [
+    "Lena Herrmann",
+    "Alina Griesel",
+    "Carmen Mossner",
+    "J. Schwarze",
+    "Martin Atzmueller"
+   ],
+   "institutions": [
+    "German Research Centre for Artificial Intelligence",
+    "Osnabrück University"
+   ],
+   "countries": [
+    "DE"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": true,
+   "class": "independent"
+  },
+  {
+   "title": "IMLMA: An Intelligent Algorithm for Model Lifecycle Management with Automated Retraining, Versioning, and Monitoring",
+   "year": 2025,
+   "venue": "Journal of Electronic Research and Application",
+   "doi": "10.26689/jera.v9i5.12394",
+   "url": "https://doi.org/10.26689/jera.v9i5.12394",
+   "authors": [
+    "Yu Cao",
+    "Yiyun He",
+    "Chi Zhang"
+   ],
+   "institutions": [],
+   "countries": [
+    "CN"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Integrating Large Language Models with MLOps Observability for Attack Surface Reduction",
+   "year": 2025,
+   "venue": "International Journal of Global Innovations and Solutions (IJGIS)",
+   "doi": "10.63412/a4t8kg68",
+   "url": "https://doi.org/10.63412/a4t8kg68",
+   "authors": [
+    "Chhaya Gunawat"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "IRSDA: An Agent-Orchestrated Framework for Enterprise Intrusion Response",
+   "year": 2025,
+   "venue": "IEEE International Conference on Big Data (BigData)",
+   "doi": "10.1109/bigdata66926.2025.11402393",
+   "url": "https://doi.org/10.1109/bigdata66926.2025.11402393",
+   "authors": [
+    "Damodar Panigrahi",
+    "Raj Patel",
+    "Shaswata Mitra",
+    "Sudip Mittal",
+    "Shahram Rahimi"
+   ],
+   "institutions": [
+    "Mississippi State University",
+    "University of Alabama"
+   ],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "llmz",
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "self"
+  },
+  {
+   "title": "Machine Learning-Specific Vulnerability Management in Artificial Intelligence Supply Chains",
+   "year": 2025,
+   "venue": "Theseus (Ammattikorkeakoulujen)",
+   "doi": "",
+   "url": "https://openalex.org/W7113342429",
+   "authors": [
+    "Sergej Weber"
+   ],
+   "institutions": [
+    "JAMK University of Applied Sciences"
+   ],
+   "countries": [
+    "FI"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Optimal Resource Allocation for ML Model Training and Deployment under Concept Drift",
+   "year": 2025,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2512.12816",
+   "url": "https://doi.org/10.48550/arxiv.2512.12816",
+   "authors": [
+    "Hasan Burhan Beytur",
+    "Haris Vikalo",
+    "Kevin S Chan",
+    "Gustavo A. De Veciana"
+   ],
+   "institutions": [
+    "DEVCOM Army Research Laboratory",
+    "The University of Texas at Austin",
+    "United States Army",
+    "United States Army Combat Capabilities Development Command"
+   ],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Ratio1 meta-OS - decentralized MLOps and beyond",
+   "year": 2025,
+   "venue": "International Conference on Control Systems and Computer Science",
+   "doi": "10.1109/cscs66924.2025.00046",
+   "url": "https://doi.org/10.1109/cscs66924.2025.00046",
+   "authors": [
+    "Andrei Ionut Damian",
+    "Cristian Bleotiu",
+    "Marius Grigoras",
+    "Petrica Butusina",
+    "Alessandro De Franceschi",
+    "Vitalii Toderian",
+    "Nicolae Ţăpuş"
+   ],
+   "institutions": [
+    "Universitatea Națională de Știință și Tehnologie Politehnica București"
+   ],
+   "countries": [
+    "RO"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "SoK: Trust-Authorization Mismatch in LLM Agent Interactions",
+   "year": 2025,
+   "venue": "arXiv.org",
+   "doi": "10.48550/arxiv.2512.06914",
+   "url": "https://doi.org/10.48550/arxiv.2512.06914",
+   "authors": [
+    "Guanquan Shi",
+    "Hao-Hua Du",
+    "Zhi-Qiang Wang",
+    "Xiaoyu Liang",
+    "Weiwen Liu",
+    "Song Bian",
+    "Zhen-Yu Guan"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "llmz"
+   ],
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  },
+  {
+   "title": "Taxonomy, Evaluation and Exploitation of IPI-Centric LLM Agent Defense Frameworks",
+   "year": 2025,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2511.15203",
+   "url": "https://doi.org/10.48550/arxiv.2511.15203",
+   "authors": [
+    "Zimo Ji",
+    "Xunguang Wang",
+    "Zongjie Li",
+    "Pingchuan Ma",
+    "Yudong Gao",
+    "Daoyuan Wu",
+    "Xincheng Yan",
+    "Tian Tian",
+    "Shuai Wang"
+   ],
+   "institutions": [
+    "Hong Kong University of Science and Technology",
+    "Lingnan University",
+    "ZTE (China)",
+    "Zhejiang University of Technology"
+   ],
+   "countries": [
+    "CN",
+    "HK"
+   ],
+   "cites": [
+    "llmz"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": true,
+   "class": "independent"
+  },
+  {
+   "title": "Towards Secure MLOps: Surveying Attacks, Mitigation Strategies, and Research Challenges",
+   "year": 2025,
+   "venue": "arXiv",
+   "doi": "10.48550/arxiv.2506.02032",
+   "url": "https://doi.org/10.48550/arxiv.2506.02032",
+   "authors": [
+    "Raj Patel",
+    "Himanshu Tripathi",
+    "Jasper Stone",
+    "Noorbakhsh Amiri Golilarz",
+    "Sudip Mittal",
+    "Shahram Rahimi",
+    "Vini Chaudhary"
+   ],
+   "institutions": [
+    "Mississippi State University",
+    "University of Alabama"
+   ],
+   "countries": [
+    "US"
+   ],
+   "cites": [
+    "navigating"
+   ],
+   "sources": [
+    "OpenAlex",
+    "Semantic Scholar"
+   ],
+   "influential": true,
+   "class": "self"
+  },
+  {
+   "title": "Uncensored AI in the Wild: Tracking Publicly Available and Locally Deployable LLMs",
+   "year": 2025,
+   "venue": "Future Internet",
+   "doi": "10.3390/fi17100477",
+   "url": "https://doi.org/10.3390/fi17100477",
+   "authors": [
+    "B. A. Sokhansanj"
+   ],
+   "institutions": [],
+   "countries": [],
+   "cites": [
+    "llmz"
+   ],
+   "sources": [
+    "Semantic Scholar"
+   ],
+   "influential": false,
+   "class": "independent"
+  }
+ ]
+}

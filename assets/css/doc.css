@@ -120,7 +120,7 @@
 }
 .outcomes b { color: var(--text); }
 
-.table-wrap { overflow-x: auto; border-radius: var(--radius); border: 1px solid var(--border); }
+.table-wrap { position: relative; overflow-x: auto; border-radius: var(--radius); border: 1px solid var(--border); }
 .doc-table { width: 100%; border-collapse: collapse; font-size: .93rem; background: var(--surface-solid); }
 .doc-table th {
   text-align: left;

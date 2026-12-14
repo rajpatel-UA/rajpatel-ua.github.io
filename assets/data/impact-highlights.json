@@ -1,0 +1,46 @@
+{
+ "_doc": "Hand-verified evidence for the Research Impact page. Every quote is copied verbatim from the citing paper; check the source before adding one.",
+ "extensions": [
+  {
+   "cites": "agenticcyops",
+   "title": "Design of a Security Framework for Multi-Agent Systems Based on Model Context Protocol in SOC Environments",
+   "authors": "R. Tavares de Pina Simões, X. A. Larriva-Novo, C. Sánchez-Zas, V. A. Villagrá",
+   "venue": "Applied Sciences 16(16), 7915, 2026",
+   "url": "https://doi.org/10.3390/app16167915",
+   "where": "Universidad Politécnica de Madrid, Spain",
+   "kind": "Builds on the framework",
+   "quotes": [
+    "Mitra et al. [15] present AgenticCyOps, the work most closely related to the architecture proposed here, decomposing the attack surface of enterprise cyber operations into component, coordination, and protocol layers and reporting a reduction of at least 72% in exploitable trust boundaries relative to a flat multi-agent system; however, the framework is not validated against controlled attack scenarios …",
+    "where AgenticCyOps [15] formalizes capability scoping, verified execution, and memory integrity as defensive principles without an implemented, experimentally evaluated middleware layer, this work operationalizes equivalent principles as concrete, testable controls and reports their behavior under 600 controlled executions rather than at the level of architectural argument."
+   ],
+   "summary": "An independent group in Madrid names AgenticCyOps as the closest prior work, then implements its defensive principles as middleware and tests them in 600 controlled runs."
+  }
+ ],
+ "extra_citing": [
+  {
+   "title": "DevOpsAD: Image Anomaly Detection Development for Productive Robots",
+   "year": 2026,
+   "venue": "Electronics 15(24), 5865",
+   "url": "https://doi.org/10.3390/electronics15245865",
+   "authors": [
+    "Firas Zoghlami",
+    "Dena Bazazian",
+    "Giovanni Luca Masala",
+    "Mario Gianni",
+    "Asiya Khan"
+   ],
+   "institutions": [
+    "University of Plymouth",
+    "University of Kent",
+    "University of Liverpool"
+   ],
+   "countries": [
+    "GB"
+   ],
+   "cites": [
+    "secure-mlops"
+   ],
+   "note": "Verified in the paper's reference list (Crossref); not yet indexed as a citation by OpenAlex or Semantic Scholar."
+  }
+ ]
+}
